@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Scholium 1 public envelope. Run scholium.py check for complete node and graph constraints.",
+  "title": "Academic Ontology public course envelope, version 1. Run academic_ontology.py check for complete node and graph constraints.",
   "type": "object",
   "additionalProperties": false,
   "required": ["@context", "@graph"],

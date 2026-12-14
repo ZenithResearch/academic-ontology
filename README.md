@@ -1,11 +1,12 @@
-# Scholium
-## A Schema.org course and research profile for Zenith Research
+# Academic Ontology
 
-**Design draft · 14 December 2026.** A scholium is a note on a text. The provisional name reflects the intended experience in Book Nook. A reader can follow a course, question a claim and keep the passage that led to that question, even after the instructor changes the syllabus.
+**Design draft · 14 December 2026.** A Schema.org profile for teaching, reading and research. A course can assign a particular edition, cite a claim and record how different investigators evaluate the evidence. A learner can keep notes and questions linked to the original passages as the course changes.
 
-[The optional Zenith extension](zenith/README.md) specializes Normalized Core 0.1.0. A conducted study is a Zenith Event. An authored evidence assessment is an Artifact. Identifying its assessor implies attribution. The [JSON-LD ontology](zenith/ontology.jsonld) encodes those relationships. The [compatibility record](zenith/compatibility.json) separates them from candidate mappings and schema checks.
+[Read the taxonomy and definitions](TAXONOMY.md) · [Inspect a course](examples/v2/course.jsonld) · [Review the import contract](DESIGN.md)
 
-Start with [the first release](examples/v1/course.jsonld), [its revision](examples/v2/course.jsonld), the [import contract](DESIGN.md) and [source audit](MAPPINGS.md). All names, URLs and observations in the examples are fictional. The inline passages are usable offline. The example.org links are placeholders.
+[The optional Zenith extension](zenith/README.md) specializes Normalized Core 0.1.0. An investigation that took place qualifies as a Zenith Event. The event is the work performed. A paper can describe several such events. An authored evidence assessment is an Artifact. Identifying its assessor implies attribution. The [JSON-LD ontology](zenith/ontology.jsonld) encodes those relationships. The [compatibility record](zenith/compatibility.json) separates them from candidate mappings and schema checks.
+
+Compare [the first release](examples/v1/course.jsonld) with [its revision](examples/v2/course.jsonld) or read the [source audit](MAPPINGS.md). The example course is fictional. Its passages are usable offline and the example.org links are placeholders.
 
 ### Try the update
 
@@ -34,11 +35,11 @@ To inspect a persistent copy and generate a standalone reader, choose a fresh fo
 
 ```sh
 out=$(mktemp -d)
-python3 scholium.py check examples/v1/course.jsonld
-python3 scholium.py import examples/v1/course.jsonld --db "$out/course.db"
-python3 scholium.py import examples/v2/course.jsonld --db "$out/course.db"
-python3 scholium.py import examples/v2/course.jsonld --db "$out/course.db"
-python3 scholium.py render examples/v2/course.jsonld > "$out/index.html"
+python3 academic_ontology.py check examples/v1/course.jsonld
+python3 academic_ontology.py import examples/v1/course.jsonld --db "$out/course.db"
+python3 academic_ontology.py import examples/v2/course.jsonld --db "$out/course.db"
+python3 academic_ontology.py import examples/v2/course.jsonld --db "$out/course.db"
+python3 academic_ontology.py render examples/v2/course.jsonld > "$out/index.html"
 python3 bridge.py examples/v2/course.jsonld > "$out/relations.json"
 echo "$out"
 ```

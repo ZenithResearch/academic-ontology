@@ -3,7 +3,7 @@
 import json
 import unittest
 
-from scholium import CONTEXT, ROOT
+from academic_ontology import CONTEXT, ROOT
 
 ZENITH = ROOT / "zenith"
 PROFILE = json.loads((ZENITH / "compatibility.json").read_bytes())

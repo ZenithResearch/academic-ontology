@@ -12,7 +12,8 @@
       "rdfs:comment": "A procedure described sufficiently for comparison between studies.",
       "rdfs:subClassOf": {
         "@id": "schema:Thing"
-      }
+      },
+      "rdfs:label": "Method"
     },
     {
       "@id": "ac:Study",
@@ -20,7 +21,8 @@
       "rdfs:comment": "An investigation actually undertaken, including an unsuccessful replication. A proposal and a report are separate resources.",
       "rdfs:subClassOf": {
         "@id": "schema:Thing"
-      }
+      },
+      "rdfs:label": "Conducted investigation"
     },
     {
       "@id": "ac:EvidenceLink",
@@ -28,97 +30,116 @@
       "rdfs:comment": "An authored record evaluating how a particular study bears on one claim.",
       "rdfs:subClassOf": {
         "@id": "schema:Thing"
-      }
+      },
+      "rdfs:label": "Evidence assessment"
     },
     {
       "@id": "ac:staff",
       "@type": "rdf:Property",
-      "rdfs:comment": "Course to a scoped role. Confers no system permissions."
+      "rdfs:comment": "Course to a scoped role. Confers no system permissions.",
+      "rdfs:label": "Course staff"
     },
     {
       "@id": "ac:holder",
       "@type": "rdf:Property",
-      "rdfs:comment": "Role to the person performing it here."
+      "rdfs:comment": "Role to the person performing it here.",
+      "rdfs:label": "Role holder"
     },
     {
       "@id": "ac:axis",
       "@type": "rdf:Property",
-      "rdfs:comment": "Classification facet for a defined term. This profile distinguishes topic and objective."
+      "rdfs:comment": "Classification facet for a defined term. This profile distinguishes topic and objective.",
+      "rdfs:label": "Classification axis"
     },
     {
       "@id": "ac:broader",
       "@type": "rdf:Property",
-      "rdfs:comment": "Narrower topic to immediate broader topic within the same set."
+      "rdfs:comment": "Narrower topic to immediate broader topic within the same set.",
+      "rdfs:label": "Broader topic"
     },
     {
       "@id": "ac:readings",
       "@type": "rdf:Property",
-      "rdfs:comment": "Lesson to ordered reading list."
+      "rdfs:comment": "Lesson to ordered reading list.",
+      "rdfs:label": "Reading list"
     },
     {
       "@id": "ac:priority",
       "@type": "rdf:Property",
-      "rdfs:comment": "Required or optional for this assignment only."
+      "rdfs:comment": "Required or optional for this assignment only.",
+      "rdfs:label": "Reading priority"
     },
     {
       "@id": "ac:locator",
       "@type": "rdf:Property",
-      "rdfs:comment": "Page, section or passage in the assigned or assessed edition."
+      "rdfs:comment": "Page, section or passage in the assigned or assessed edition.",
+      "rdfs:label": "Source location"
     },
     {
       "@id": "ac:asCited",
       "@type": "rdf:Property",
-      "rdfs:comment": "Citation exactly as given for this assignment."
+      "rdfs:comment": "Citation exactly as given for this assignment.",
+      "rdfs:label": "Citation as assigned"
     },
     {
       "@id": "ac:urlSource",
       "@type": "rdf:Property",
-      "rdfs:comment": "Origin of the recorded primary URL in this release."
+      "rdfs:comment": "Origin of the recorded primary URL in this release.",
+      "rdfs:label": "URL provenance"
     },
     {
       "@id": "ac:method",
       "@type": "rdf:Property",
-      "rdfs:comment": "Study to method used."
+      "rdfs:comment": "Study to method used.",
+      "rdfs:label": "Method used"
     },
     {
       "@id": "ac:source",
       "@type": "rdf:Property",
-      "rdfs:comment": "Study to the edition reporting it."
+      "rdfs:comment": "Study to the edition reporting it.",
+      "rdfs:label": "Reporting edition"
     },
     {
       "@id": "ac:replicates",
       "@type": "rdf:Property",
-      "rdfs:comment": "Replication attempt to earlier study. The relation alone says nothing about success."
+      "rdfs:comment": "Replication attempt to earlier study. The relation alone says nothing about success.",
+      "rdfs:label": "Replication target"
     },
     {
       "@id": "ac:outcome",
       "@type": "rdf:Property",
-      "rdfs:comment": "Reported result of this study."
+      "rdfs:comment": "Reported result of this study.",
+      "rdfs:label": "Reported outcome"
     },
     {
       "@id": "ac:study",
       "@type": "rdf:Property",
-      "rdfs:comment": "Evaluation to the study being assessed."
+      "rdfs:comment": "Evaluation to the study being assessed.",
+      "rdfs:label": "Investigation assessed"
     },
     {
       "@id": "ac:claim",
       "@type": "rdf:Property",
-      "rdfs:comment": "Evaluation to the proposition it addresses."
+      "rdfs:comment": "Evaluation to the proposition it addresses.",
+      "rdfs:label": "Claim assessed"
     },
     {
       "@id": "ac:stance",
       "@type": "rdf:Property",
-      "rdfs:comment": "Direction of this assessment. Supports, challenges or inconclusive."
+      "rdfs:comment": "Direction of this assessment. Supports, challenges or inconclusive.",
+      "rdfs:label": "Evidential stance"
     },
     {
       "@id": "ac:limitation",
       "@type": "rdf:Property",
-      "rdfs:comment": "Boundary on the inference from the study to the claim."
+      "rdfs:comment": "Boundary on the inference from the study to the claim.",
+      "rdfs:label": "Limitation"
     },
     {
       "@id": "ac:assessor",
       "@type": "rdf:Property",
-      "rdfs:comment": "Person responsible for this evidence judgment."
+      "rdfs:comment": "Person responsible for this evidence judgment.",
+      "rdfs:label": "Assessor"
     }
   ]
 }

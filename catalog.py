@@ -7,7 +7,7 @@ import sys
 from collections import Counter
 from pathlib import Path
 
-from scholium import require, unique
+from academic_ontology import require, unique
 
 
 def document(path):

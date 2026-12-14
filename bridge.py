@@ -5,7 +5,7 @@ import json
 import sys
 from pathlib import Path
 
-from scholium import CONTEXT, validate
+from academic_ontology import CONTEXT, validate
 
 
 def project(raw):

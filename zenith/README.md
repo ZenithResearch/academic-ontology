@@ -1,14 +1,14 @@
-# How Scholium extends Zenith
+# How the Academic Ontology extends Zenith
 
 Use [the portable vocabulary](../vocabulary.jsonld) with a course on its own. To interpret that course in Zenith, also load [the extension](ontology.jsonld) and the [Normalized Core 0.1.0 module](https://zenith-research.ca/ontology/normalized/v0.1.0/modules/core.jsonld) named by its single OWL import. This draft defines no upstream terms or equivalences. The official module supplies all three required parent terms. No work management, messaging or other application imports are needed.
 
-| Scholium term | Formal relationship | Zenith parent | Meaning |
+| Academic term | Formal relationship | Zenith parent | Meaning |
 |---|---|---|---|
-| ac:Study | rdfs:subClassOf | zn:Event | The investigation occurred. Its plan and report are distinct. |
+| ac:Study | rdfs:subClassOf | zn:Event | The [investigation](../TAXONOMY.md#when-is-a-study-an-event) occurred. Its plan and report are distinct. |
 | ac:EvidenceLink | rdfs:subClassOf | zn:Artifact | The authored judgment is an output, even if the result is inconclusive. |
 | ac:assessor | rdfs:subPropertyOf | zn:ATTRIBUTED_TO | Responsibility for an assessment implies attribution, with no grant of authority. |
 
-In [the example](../examples/v2/course.jsonld), the second study reports disagreement on tray B. The assessment of its bearing on tray A is inconclusive. Zenith receives an event, an artifact and an attribution from that part of the graph. The direction of the judgment, its limitations and the fact that this was a replication stay in Scholium. A generic attribution cannot establish that someone assessed a claim.
+In [the example](../examples/v2/course.jsonld), the second study reports disagreement on tray B. The assessment of its bearing on tray A is inconclusive. Zenith receives an event, an artifact and an attribution from that part of the graph. The direction of the judgment, its limitations and the fact that this was a replication stay in the academic vocabulary. A generic attribution cannot establish that someone assessed a claim.
 
 ## Compatibility outside those three axioms
 

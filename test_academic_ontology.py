@@ -4,8 +4,8 @@ import tempfile
 import unittest
 from pathlib import Path
 
+from academic_ontology import ROOT, database, load, render
 from learner import BASE, COURSE, records, review, seed
-from scholium import ROOT, database, load, render
 
 V1, V2 = [(ROOT / f"examples/v{v}/course.jsonld").read_bytes() for v in (1, 2)]
 
@@ -151,3 +151,17 @@ class ImportTests(unittest.TestCase):
         target.write_text(json.dumps(doc))
         with self.assertRaisesRegex(ValueError, "unknown reference"):
             stage(directory)
+
+
+class TaxonomyTests(unittest.TestCase):
+    def test_public_vocabulary_and_course_types_are_documented(self):
+        guide = (ROOT / "TAXONOMY.md").read_text()
+        vocab = json.loads((ROOT / "vocabulary.jsonld").read_bytes())
+        schema = json.loads((ROOT / "course.schema.json").read_bytes())
+        types = schema["properties"]["@graph"]["items"]["properties"]["@type"]["enum"]
+        for node in vocab["@graph"]:
+            self.assertTrue(node["rdfs:label"].strip())
+            self.assertTrue(node["rdfs:comment"].strip())
+        for term in set(types) | {node["@id"] for node in vocab["@graph"]}:
+            with self.subTest(term=term):
+                self.assertIn(f"`{term}`", guide)

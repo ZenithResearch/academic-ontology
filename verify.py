@@ -12,8 +12,8 @@ from jsonschema import Draft202012Validator
 from pyld import jsonld
 from referencing import Registry, Resource
 
+from academic_ontology import CONTEXT, ROOT, validate
 from bridge import project
-from scholium import CONTEXT, ROOT, validate
 from zenith_check import check_extension
 
 if not __debug__:

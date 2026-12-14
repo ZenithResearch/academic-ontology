@@ -4,7 +4,7 @@ import json
 import tempfile
 from pathlib import Path
 
-from scholium import ROOT, database, load, require
+from academic_ontology import ROOT, database, load, require
 
 BASE = "https://example.org/fieldschool/"
 COURSE = BASE + "course"

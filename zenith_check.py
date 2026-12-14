@@ -5,7 +5,7 @@ import json
 from owlrl import DeductiveClosure, RDFS_Semantics
 from rdflib import OWL, RDF, RDFS, Graph, Namespace, URIRef
 
-from scholium import CONTEXT, ROOT
+from academic_ontology import CONTEXT, ROOT
 
 AC = Namespace(CONTEXT["ac"])
 ZN = Namespace("https://zenith-research.ca/ontology/terms/")

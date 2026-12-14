@@ -9,7 +9,7 @@
     {
       "@id": "ac:ZenithExtension",
       "@type": "owl:Ontology",
-      "rdfs:label": "Scholium extension of Zenith Normalized Core",
+      "rdfs:label": "Academic Ontology extension of Zenith Normalized Core",
       "owl:versionInfo": "0.1.0-draft",
       "owl:imports": {
         "@id": "https://zenith-research.ca/ontology/normalized/v0.1.0/modules/core.jsonld"
