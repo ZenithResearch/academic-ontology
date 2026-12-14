@@ -1,0 +1,333 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "ac": "https://github.com/ZenithResearch/academic-ontology#"
+  },
+  "@graph": [
+    {
+      "@id": "https://example.org/fieldschool/course",
+      "@type": "Course",
+      "name": "How reliable is a count?",
+      "version": 1,
+      "provider": {
+        "@id": "https://example.org/fieldschool/college"
+      },
+      "ac:staff": [
+        {
+          "@id": "https://example.org/fieldschool/instructor"
+        }
+      ],
+      "hasPart": [
+        {
+          "@id": "https://example.org/fieldschool/sampling"
+        }
+      ],
+      "about": [
+        {
+          "@id": "https://example.org/fieldschool/repeat"
+        }
+      ]
+    },
+    {
+      "@id": "https://example.org/fieldschool/college",
+      "@type": "EducationalOrganization",
+      "name": "Field School · fictional example"
+    },
+    {
+      "@id": "https://example.org/fieldschool/lee",
+      "@type": "Person",
+      "name": "Lee Grey"
+    },
+    {
+      "@id": "https://example.org/fieldschool/instructor",
+      "@type": "Role",
+      "name": "Course instructor",
+      "roleName": "Instructor",
+      "ac:holder": {
+        "@id": "https://example.org/fieldschool/lee"
+      }
+    },
+    {
+      "@id": "https://example.org/fieldschool/subjects",
+      "@type": "DefinedTermSet",
+      "name": "Subjects"
+    },
+    {
+      "@id": "https://example.org/fieldschool/methods",
+      "@type": "DefinedTerm",
+      "name": "Research methods",
+      "ac:axis": "topic",
+      "inDefinedTermSet": {
+        "@id": "https://example.org/fieldschool/subjects"
+      }
+    },
+    {
+      "@id": "https://example.org/fieldschool/repeat",
+      "@type": "DefinedTerm",
+      "name": "Repeatability",
+      "ac:axis": "topic",
+      "inDefinedTermSet": {
+        "@id": "https://example.org/fieldschool/subjects"
+      },
+      "ac:broader": {
+        "@id": "https://example.org/fieldschool/methods"
+      }
+    },
+    {
+      "@id": "https://example.org/fieldschool/skills",
+      "@type": "DefinedTermSet",
+      "name": "Learning outcomes"
+    },
+    {
+      "@id": "https://example.org/fieldschool/compare",
+      "@type": "DefinedTerm",
+      "name": "Compare two counts and identify one limit on the inference.",
+      "ac:axis": "objective",
+      "inDefinedTermSet": {
+        "@id": "https://example.org/fieldschool/skills"
+      }
+    },
+    {
+      "@id": "https://example.org/fieldschool/sampling",
+      "@type": "LearningResource",
+      "name": "Sampling",
+      "learningResourceType": "module",
+      "position": 1,
+      "hasPart": [
+        {
+          "@id": "https://example.org/fieldschool/counts"
+        }
+      ]
+    },
+    {
+      "@id": "https://example.org/fieldschool/counts",
+      "@type": "LearningResource",
+      "name": "Two counts of one tray",
+      "learningResourceType": "lesson",
+      "position": 1,
+      "teaches": [
+        {
+          "@id": "https://example.org/fieldschool/compare"
+        }
+      ],
+      "ac:readings": {
+        "@id": "https://example.org/fieldschool/list"
+      },
+      "hasPart": [
+        {
+          "@id": "https://example.org/fieldschool/talk"
+        },
+        {
+          "@id": "https://example.org/fieldschool/practice"
+        },
+        {
+          "@id": "https://example.org/fieldschool/check"
+        }
+      ],
+      "citation": [
+        {
+          "@id": "https://example.org/fieldschool/guide1"
+        },
+        {
+          "@id": "https://example.org/fieldschool/paper1"
+        }
+      ]
+    },
+    {
+      "@id": "https://example.org/fieldschool/talk",
+      "@type": "LearningResource",
+      "name": "Lecture · Disagreement",
+      "learningResourceType": "lecture",
+      "author": {
+        "@id": "https://example.org/fieldschool/lee"
+      },
+      "text": "Two readers may agree and still miss the same object. Repeatability measures agreement. Accuracy needs a reference."
+    },
+    {
+      "@id": "https://example.org/fieldschool/practice",
+      "@type": "LearningResource",
+      "name": "Study activity",
+      "learningResourceType": "activity",
+      "teaches": [
+        {
+          "@id": "https://example.org/fieldschool/compare"
+        }
+      ],
+      "text": "Draw twelve dots. Cover one. Ask two people to count the visible dots independently. Record both answers."
+    },
+    {
+      "@id": "https://example.org/fieldschool/check",
+      "@type": "Quiz",
+      "name": "Check your reasoning",
+      "assesses": [
+        {
+          "@id": "https://example.org/fieldschool/compare"
+        }
+      ],
+      "text": "Both readers counted eleven. What would you need to know to decide whether twelve dots were present?"
+    },
+    {
+      "@id": "https://example.org/fieldschool/list",
+      "@type": "ItemList",
+      "name": "Read before attempting the exercise",
+      "itemListElement": [
+        {
+          "@id": "https://example.org/fieldschool/result"
+        },
+        {
+          "@id": "https://example.org/fieldschool/prep"
+        }
+      ]
+    },
+    {
+      "@id": "https://example.org/fieldschool/prep",
+      "@type": "ListItem",
+      "name": "Prepare",
+      "position": 1,
+      "item": {
+        "@id": "https://example.org/fieldschool/guide1"
+      },
+      "ac:locator": "§1",
+      "ac:priority": "required",
+      "ac:asCited": "Grey, Counting guide (1st ed.)"
+    },
+    {
+      "@id": "https://example.org/fieldschool/result",
+      "@type": "ListItem",
+      "name": "Inspect counts",
+      "position": 2,
+      "item": {
+        "@id": "https://example.org/fieldschool/paper1"
+      },
+      "ac:locator": "Table 1",
+      "ac:priority": "required",
+      "ac:asCited": "Grey, Tray counts (2026), table 1"
+    },
+    {
+      "@id": "https://example.org/fieldschool/guide",
+      "@type": "Book",
+      "name": "Counting guide",
+      "author": {
+        "@id": "https://example.org/fieldschool/lee"
+      }
+    },
+    {
+      "@id": "https://example.org/fieldschool/guide1",
+      "@type": "Book",
+      "name": "Counting guide I",
+      "version": "1",
+      "exampleOfWork": {
+        "@id": "https://example.org/fieldschool/guide"
+      },
+      "url": "https://example.org/fieldschool/guide-v1",
+      "ac:urlSource": "Instructor bibliography, entry 1",
+      "text": "§1. Count visible dots once, without discussing your answer."
+    },
+    {
+      "@id": "https://example.org/fieldschool/paper",
+      "@type": "ScholarlyArticle",
+      "name": "Tray counts",
+      "author": {
+        "@id": "https://example.org/fieldschool/lee"
+      },
+      "identifier": "FIELD-7"
+    },
+    {
+      "@id": "https://example.org/fieldschool/paper1",
+      "@type": "ScholarlyArticle",
+      "name": "Tray counts · publication copy",
+      "version": "1",
+      "exampleOfWork": {
+        "@id": "https://example.org/fieldschool/paper"
+      },
+      "url": "https://example.org/fieldschool/old-paper",
+      "ac:urlSource": "Instructor bibliography, entry 2",
+      "text": "Table 1. On tray A, both observers recorded 11. Table 2. On tray B, they recorded 10 and 11."
+    },
+    {
+      "@id": "https://example.org/fieldschool/claim",
+      "@type": "Claim",
+      "name": "Agreement",
+      "text": "The two observers agreed on tray A.",
+      "citation": {
+        "@id": "https://example.org/fieldschool/paper1"
+      }
+    },
+    {
+      "@id": "https://example.org/fieldschool/question",
+      "@type": "Question",
+      "name": "Transfer",
+      "text": "Does agreement extend to a second tray?",
+      "about": {
+        "@id": "https://example.org/fieldschool/claim"
+      }
+    },
+    {
+      "@id": "https://example.org/fieldschool/protocol",
+      "@type": "ac:Method",
+      "name": "Independent counts",
+      "description": "Two observers count the same visible dots without conferring."
+    },
+    {
+      "@id": "https://example.org/fieldschool/trial",
+      "@type": "ac:Study",
+      "name": "First observation",
+      "ac:method": {
+        "@id": "https://example.org/fieldschool/protocol"
+      },
+      "ac:source": {
+        "@id": "https://example.org/fieldschool/paper1"
+      },
+      "ac:outcome": "11 and 11 on A"
+    },
+    {
+      "@id": "https://example.org/fieldschool/retry",
+      "@type": "ac:Study",
+      "name": "Conceptual replication",
+      "ac:method": {
+        "@id": "https://example.org/fieldschool/protocol"
+      },
+      "ac:source": {
+        "@id": "https://example.org/fieldschool/paper1"
+      },
+      "ac:outcome": "10 and 11 on B",
+      "ac:replicates": {
+        "@id": "https://example.org/fieldschool/trial"
+      }
+    },
+    {
+      "@id": "https://example.org/fieldschool/ev1",
+      "@type": "ac:EvidenceLink",
+      "name": "Assessment of trial",
+      "ac:study": {
+        "@id": "https://example.org/fieldschool/trial"
+      },
+      "ac:claim": {
+        "@id": "https://example.org/fieldschool/claim"
+      },
+      "ac:stance": "supports",
+      "ac:locator": "Table 1",
+      "ac:limitation": "One pair of observers. Accuracy was not measured.",
+      "ac:assessor": {
+        "@id": "https://example.org/fieldschool/lee"
+      }
+    },
+    {
+      "@id": "https://example.org/fieldschool/ev2",
+      "@type": "ac:EvidenceLink",
+      "name": "Assessment of retry",
+      "ac:study": {
+        "@id": "https://example.org/fieldschool/retry"
+      },
+      "ac:claim": {
+        "@id": "https://example.org/fieldschool/claim"
+      },
+      "ac:stance": "inconclusive",
+      "ac:locator": "Table 2",
+      "ac:limitation": "A different tray cannot disprove the recorded counts on A.",
+      "ac:assessor": {
+        "@id": "https://example.org/fieldschool/lee"
+      }
+    }
+  ]
+}

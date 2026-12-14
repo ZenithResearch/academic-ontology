@@ -1,0 +1,23 @@
+{
+  "profile": "https://github.com/ZenithResearch/academic-ontology#ZenithExtension",
+  "status": "draft",
+  "ontology": "ontology.jsonld",
+  "sourcePins": "../pins.json",
+  "import": {
+    "manifest": "norm-manifest",
+    "module": "norm-core.jsonld",
+    "version": "0.1.0"
+  },
+  "comparisonOnly": ["legacy", "active", "core-ontology.jsonld"],
+  "candidateProjections": [
+    {"source": "schema:Person", "target": "zn:Person", "requires": "Confirmed human identity"},
+    {"source": "schema:EducationalOrganization", "target": "zn:Organization", "requires": "Identified institution"},
+    {"source": "schema:CreativeWork", "target": "zn:Artifact", "requires": "Captured edition that serves as evidence or output"}
+  ],
+  "schemaChecks": {
+    "domain": "norm-domain.schema.json",
+    "sourcedRelation": "norm-evidence.schema.json#/$defs/SourcedRelation",
+    "artifactRef": "norm-core.schema.json#/$defs/ArtifactRef"
+  },
+  "localOnly": ["ac:Method", "ac:replicates", "ac:stance", "ac:limitation", "ac:readings", "ac:broader"]
+}

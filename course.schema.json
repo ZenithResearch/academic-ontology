@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Scholium 1 public envelope. Run scholium.py check for complete node and graph constraints.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["@context", "@graph"],
+  "properties": {
+    "@context": {"const": {"@vocab":"https://schema.org/","ac":"https://github.com/ZenithResearch/academic-ontology#"}},
+    "@graph": {
+      "type":"array",
+      "minItems":1,
+      "contains":{"properties":{"@type":{"const":"Course"}}},
+      "minContains":1, "maxContains":1,
+      "items": {
+        "type":"object",
+        "required":["@id","@type","name"],
+        "properties":{
+          "@id":{"$ref":"#/$defs/id"},
+          "@type":{"enum":["Course","EducationalOrganization","Person","Role","DefinedTermSet","DefinedTerm","LearningResource","Quiz","ItemList","ListItem","Book","ScholarlyArticle","WebPage","CreativeWork","Claim","Question","ac:Method","ac:Study","ac:EvidenceLink"]},
+          "name":{"type":"string","minLength":1},
+          "position":{"type":"integer","minimum":1},
+          "url":{"type":"string","pattern":"^https://"},
+          "item":{"$ref":"#/$defs/ref"},
+          "exampleOfWork":{"$ref":"#/$defs/ref"},
+          "itemListElement":{"type":"array","minItems":1,"uniqueItems":true,"items":{"$ref":"#/$defs/ref"}}
+        },
+        "allOf":[
+          {"if":{"properties":{"@type":{"const":"Course"}}},"then":{"required":["version","hasPart","provider"],"properties":{"version":{"type":"integer","minimum":1}}}},
+          {"if":{"properties":{"@type":{"const":"ListItem"}}},"then":{"required":["position","item","ac:asCited","ac:locator","ac:priority"]}},
+          {"if":{"properties":{"@type":{"const":"ItemList"}}},"then":{"required":["itemListElement"]}},
+          {"if":{"required":["exampleOfWork"]},"then":{"required":["url","version","ac:urlSource"]}}
+        ]
+      }
+    }
+  },
+  "$defs":{
+    "id":{"type":"string","maxLength":191,"pattern":"^(https://|urn:)"},
+    "ref":{"type":"object","additionalProperties":false,"required":["@id"],"properties":{"@id":{"$ref":"#/$defs/id"}}}
+  }
+}

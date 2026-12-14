@@ -1,0 +1,40 @@
+{
+  "@context": {
+    "ac": "https://github.com/ZenithResearch/academic-ontology#",
+    "zn": "https://zenith-research.ca/ontology/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#"
+  },
+  "@graph": [
+    {
+      "@id": "ac:ZenithExtension",
+      "@type": "owl:Ontology",
+      "rdfs:label": "Scholium extension of Zenith Normalized Core",
+      "owl:versionInfo": "0.1.0-draft",
+      "owl:imports": {
+        "@id": "https://zenith-research.ca/ontology/normalized/v0.1.0/modules/core.jsonld"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://github.com/ZenithResearch/academic-ontology/blob/main/vocabulary.jsonld"
+      }
+    },
+    {
+      "@id": "ac:Study",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": {"@id": "zn:Event"},
+      "rdfs:comment": "The investigation that took place, distinct from the plan, method and reporting edition."
+    },
+    {
+      "@id": "ac:EvidenceLink",
+      "@type": "owl:Class",
+      "rdfs:subClassOf": {"@id": "zn:Artifact"},
+      "rdfs:comment": "The assessment record is an output. Its existence does not establish the truth of its claim."
+    },
+    {
+      "@id": "ac:assessor",
+      "@type": "owl:ObjectProperty",
+      "rdfs:subPropertyOf": {"@id": "zn:ATTRIBUTED_TO"},
+      "rdfs:comment": "The assessor is responsible for the judgment recorded in an EvidenceLink. This grants no authority."
+    }
+  ]
+}

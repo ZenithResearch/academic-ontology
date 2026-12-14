@@ -1,0 +1,5 @@
+PyLD==3.3.0
+jsonschema==4.26.0
+sqlglot==30.40.0
+rdflib==7.6.0
+owlrl==7.6.2

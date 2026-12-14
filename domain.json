@@ -1,0 +1,9 @@
+{
+  "id": "https://example.org/fieldschool/domain",
+  "type": "zn:Domain",
+  "key": "fieldschool:research",
+  "publisher": "fieldschool",
+  "label": "Research methods",
+  "scope": "Design, interpretation and replication of classroom studies.",
+  "vocabularyRef": "https://example.org/fieldschool/subjects"
+}

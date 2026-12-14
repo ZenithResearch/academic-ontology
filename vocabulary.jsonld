@@ -1,0 +1,124 @@
+{
+  "@context": {
+    "ac": "https://github.com/ZenithResearch/academic-ontology#",
+    "schema": "https://schema.org/",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  },
+  "@graph": [
+    {
+      "@id": "ac:Method",
+      "@type": "rdfs:Class",
+      "rdfs:comment": "A procedure described sufficiently for comparison between studies.",
+      "rdfs:subClassOf": {
+        "@id": "schema:Thing"
+      }
+    },
+    {
+      "@id": "ac:Study",
+      "@type": "rdfs:Class",
+      "rdfs:comment": "An investigation actually undertaken, including an unsuccessful replication. A proposal and a report are separate resources.",
+      "rdfs:subClassOf": {
+        "@id": "schema:Thing"
+      }
+    },
+    {
+      "@id": "ac:EvidenceLink",
+      "@type": "rdfs:Class",
+      "rdfs:comment": "An authored record evaluating how a particular study bears on one claim.",
+      "rdfs:subClassOf": {
+        "@id": "schema:Thing"
+      }
+    },
+    {
+      "@id": "ac:staff",
+      "@type": "rdf:Property",
+      "rdfs:comment": "Course to a scoped role. Confers no system permissions."
+    },
+    {
+      "@id": "ac:holder",
+      "@type": "rdf:Property",
+      "rdfs:comment": "Role to the person performing it here."
+    },
+    {
+      "@id": "ac:axis",
+      "@type": "rdf:Property",
+      "rdfs:comment": "Classification facet for a defined term. This profile distinguishes topic and objective."
+    },
+    {
+      "@id": "ac:broader",
+      "@type": "rdf:Property",
+      "rdfs:comment": "Narrower topic to immediate broader topic within the same set."
+    },
+    {
+      "@id": "ac:readings",
+      "@type": "rdf:Property",
+      "rdfs:comment": "Lesson to ordered reading list."
+    },
+    {
+      "@id": "ac:priority",
+      "@type": "rdf:Property",
+      "rdfs:comment": "Required or optional for this assignment only."
+    },
+    {
+      "@id": "ac:locator",
+      "@type": "rdf:Property",
+      "rdfs:comment": "Page, section or passage in the assigned or assessed edition."
+    },
+    {
+      "@id": "ac:asCited",
+      "@type": "rdf:Property",
+      "rdfs:comment": "Citation exactly as given for this assignment."
+    },
+    {
+      "@id": "ac:urlSource",
+      "@type": "rdf:Property",
+      "rdfs:comment": "Origin of the recorded primary URL in this release."
+    },
+    {
+      "@id": "ac:method",
+      "@type": "rdf:Property",
+      "rdfs:comment": "Study to method used."
+    },
+    {
+      "@id": "ac:source",
+      "@type": "rdf:Property",
+      "rdfs:comment": "Study to the edition reporting it."
+    },
+    {
+      "@id": "ac:replicates",
+      "@type": "rdf:Property",
+      "rdfs:comment": "Replication attempt to earlier study. The relation alone says nothing about success."
+    },
+    {
+      "@id": "ac:outcome",
+      "@type": "rdf:Property",
+      "rdfs:comment": "Reported result of this study."
+    },
+    {
+      "@id": "ac:study",
+      "@type": "rdf:Property",
+      "rdfs:comment": "Evaluation to the study being assessed."
+    },
+    {
+      "@id": "ac:claim",
+      "@type": "rdf:Property",
+      "rdfs:comment": "Evaluation to the proposition it addresses."
+    },
+    {
+      "@id": "ac:stance",
+      "@type": "rdf:Property",
+      "rdfs:comment": "Direction of this assessment. Supports, challenges or inconclusive."
+    },
+    {
+      "@id": "ac:limitation",
+      "@type": "rdf:Property",
+      "rdfs:comment": "Boundary on the inference from the study to the claim."
+    },
+    {
+      "@id": "ac:assessor",
+      "@type": "rdf:Property",
+      "rdfs:comment": "Person responsible for this evidence judgment."
+    }
+  ]
+}

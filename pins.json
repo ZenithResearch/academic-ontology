@@ -1,0 +1,118 @@
+{
+  "schema": [
+    "https://schema.org/version/30.1/schemaorg-current-https.jsonld",
+    "0a4b8c4c910fc831ec8695196510973390906a5ee34dc6b862dfec4d21a12f74"
+  ],
+  "registry": [
+    "https://zenith-research.ca/ontology/registry/v1/releases/04fb5df8cd65911cbb1dce8b9e3386239f0c820f5e5e6832cfb50ea6d90493af/index.json",
+    "04fb5df8cd65911cbb1dce8b9e3386239f0c820f5e5e6832cfb50ea6d90493af"
+  ],
+  "9cfb0": [
+    "https://zenith-research.ca/ontology/packages/v1/releases/9cfb0bd3eb3fa0a431cf51b98bbdcefc5591751edbaedc30d3342dae1336e319.json",
+    "9cfb0bd3eb3fa0a431cf51b98bbdcefc5591751edbaedc30d3342dae1336e319"
+  ],
+  "98295": [
+    "https://zenith-research.ca/ontology/packages/v1/releases/982955c74537f240c3fddf57df823281cd690f4a3d3f76ed1a46f37f648d6e7b.json",
+    "982955c74537f240c3fddf57df823281cd690f4a3d3f76ed1a46f37f648d6e7b"
+  ],
+  "20fd2": [
+    "https://zenith-research.ca/ontology/packages/v1/releases/20fd2e1f0ce3e1c24a51c3117a8fa3748d3fc7ba5f5ffc43f7d4ed16fa1e3e3f.json",
+    "20fd2e1f0ce3e1c24a51c3117a8fa3748d3fc7ba5f5ffc43f7d4ed16fa1e3e3f"
+  ],
+  "f75d7": [
+    "https://zenith-research.ca/ontology/packages/v1/releases/f75d7567669446264fa241ffce64cd5998f1dc224c4ee28ec6656fe80d22f1f7.json",
+    "f75d7567669446264fa241ffce64cd5998f1dc224c4ee28ec6656fe80d22f1f7"
+  ],
+  "f3195": [
+    "https://zenith-research.ca/ontology/packages/v1/releases/f31955e346ebe4f098e6c35aa0c96f763658bd91f540737c720e17dd453b7727.json",
+    "f31955e346ebe4f098e6c35aa0c96f763658bd91f540737c720e17dd453b7727"
+  ],
+  "core-manifest": [
+    "https://zenith-research.ca/ontology/v0.13.0/manifest.json",
+    "71c80068182f46bc30c019669d201cb6a5366646274737618c949802d9434a64"
+  ],
+  "core-context.jsonld": [
+    "https://zenith-research.ca/ontology/v0.13.0/context.jsonld",
+    "bcb4c213b415cc4058361d7c6dbf28b90cb40a39d53ebefe506990c8dca91d6c"
+  ],
+  "core-ontology.jsonld": [
+    "https://zenith-research.ca/ontology/v0.13.0/ontology.jsonld",
+    "1fb2bed259098f94863ecf9fcc7da6edbf28c8b110f56e6c370545e877fb39e6"
+  ],
+  "dg-manifest": [
+    "https://zenith-research.ca/ontology/devgraph/v0.1.0/manifest.json",
+    "ea5ad93dcccccb16c291949ccf8928e583fe42d14e37e5010b6cafed899aa141"
+  ],
+  "dg-context.jsonld": [
+    "https://zenith-research.ca/ontology/devgraph/v0.1.0/context.jsonld",
+    "ca5a9bffbfb1779682428381fe59d26741a0d89f8984ab16075c0ff85c77c32a"
+  ],
+  "dg-ontology.jsonld": [
+    "https://zenith-research.ca/ontology/devgraph/v0.1.0/ontology.jsonld",
+    "b6ecdfa78e937e3d40a97048e4cc2ae741f593d2a7f000019d2711390b454cec"
+  ],
+  "norm-manifest": [
+    "https://zenith-research.ca/ontology/normalized/v0.1.0/manifest.json",
+    "d73a66b7f780b8ebc1ec1ac1f7d3791eec91a0259dca90faf37927636ad08a4a"
+  ],
+  "norm-core.jsonld": [
+    "https://zenith-research.ca/ontology/normalized/v0.1.0/modules/core.jsonld",
+    "7b5700135b8880b587a9a09d81cf11f6a02e06ca9202a918cb94cc0e9feadc62"
+  ],
+  "norm-directory.jsonld": [
+    "https://zenith-research.ca/ontology/normalized/v0.1.0/modules/directory.jsonld",
+    "aa77d70b7223d2e18d0e9b4d5916d1f8a39d182453ae723b22fddc7c0ecdd800"
+  ],
+  "norm-messaging.jsonld": [
+    "https://zenith-research.ca/ontology/normalized/v0.1.0/modules/messaging.jsonld",
+    "c2eaad021db3c123fb6aa838f3f8ff09a306fe4a21b8d81094937dfa314a6a45"
+  ],
+  "norm-request-management.jsonld": [
+    "https://zenith-research.ca/ontology/normalized/v0.1.0/modules/request-management.jsonld",
+    "2cf8fd6089a5d4c4e67240a61195cd8c25b60684d43aef90003ae9a1695695d5"
+  ],
+  "norm-vocabulary.jsonld": [
+    "https://zenith-research.ca/ontology/normalized/v0.1.0/modules/vocabulary.jsonld",
+    "e0916fa6f137a431001071b9dcc4d241aaa7093dab590bba6803e2a940d5bc86"
+  ],
+  "norm-work.jsonld": [
+    "https://zenith-research.ca/ontology/normalized/v0.1.0/modules/work.jsonld",
+    "50b236421e6af13cd86322c692aa1a2e6449cb6e4dcc232f545d4fc0b476e97a"
+  ],
+  "norm-ontology.jsonld": [
+    "https://zenith-research.ca/ontology/normalized/v0.1.0/ontology.jsonld",
+    "fba4301cf6408c8b66cd0ab072cd1d8b9cc1483f552074e4705d93367d0a41d1"
+  ],
+  "norm-core.schema.json": [
+    "https://zenith-research.ca/ontology/normalized/v0.1.0/schemas/core.schema.json",
+    "cb9222ce2c13e1a911191b1aa0e3cef6a5baed4bd8e8ba4d3b0004875f510eed"
+  ],
+  "norm-domain.schema.json": [
+    "https://zenith-research.ca/ontology/normalized/v0.1.0/schemas/domain.schema.json",
+    "cae22f80d6c64174b66906c03dd55869306e8ea0f2eb3799e8440442512e8c98"
+  ],
+  "norm-evidence.schema.json": [
+    "https://zenith-research.ca/ontology/normalized/v0.1.0/schemas/evidence.schema.json",
+    "c18a290ba9930bc008f5f2a0a018828f744493dd02739a2f2b6343eb6b7c6a1c"
+  ],
+  "legacy": [
+    "https://zenith-research.ca/ontology/v0.6.0/ontology.jsonld",
+    "3dd65ac8bc0fc9304b10bfd7e630e5a04dd1ba7d3b23c657beda20c6757a512c"
+  ],
+  "active": [
+    "https://zenith-research.ca/ontology/v0.10.0/ontology.jsonld",
+    "296572a1e9787a2aeeb5c553020912d038256a8fb81ffcbfa7e330f00e1b5d42"
+  ],
+  "bn0.3.0": [
+    "https://raw.githubusercontent.com/bananawalnut/booknook/0649fa0f00fd790a24c10d94be805c3b286b1d70/ontology/v0.3.0/ontology.jsonld",
+    "b3eb95e7952ec2c011f62c41ff76218988716d261e6ae6d5e346f78b6066e940"
+  ],
+  "bn0.4.0": [
+    "https://raw.githubusercontent.com/bananawalnut/booknook/0649fa0f00fd790a24c10d94be805c3b286b1d70/ontology/v0.4.0/ontology.jsonld",
+    "f095c2163e367df52f646624224e195c1ca527783c1f442dd075768340cdf401"
+  ],
+  "bn0.5.0": [
+    "https://raw.githubusercontent.com/bananawalnut/booknook/0649fa0f00fd790a24c10d94be805c3b286b1d70/ontology/v0.5.0/ontology.jsonld",
+    "8fe68f1fcb3c22c2a9989dfbff9c6f43761d2c9f096d679efab0fea60215bcc5"
+  ]
+}
